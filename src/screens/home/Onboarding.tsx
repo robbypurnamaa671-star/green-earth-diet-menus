@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Leaf } from 'lucide-react';
+import { Logo } from '../../components/Logo';
 import { RecipeArt } from '../../components/RecipeArt';
 import { BUILTIN_RECIPE_BY_ID } from '../../content/recipes';
 import type { DietStyle, Lifestyle, Restriction, Skill } from '../../db/schema';
@@ -43,7 +43,7 @@ export default function Onboarding() {
     <main className="onboard">
       <div className="row between">
         <span className="row small bold" style={{ color: 'var(--primary)' }}>
-          <Leaf size={18} /> Green Earth Diet Menus
+          <Logo size={28} /> Green Earth Diet Menus
         </span>
         <button className="link-btn" onClick={() => finish(false)}>
           Skip
